@@ -1,5 +1,5 @@
 # EX No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE: 13/11/2026
+## DATE: 30/11/2026
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -14,27 +14,23 @@ To create orthographic view of given 3D model
 
 Step 1:
 
-* Draw a line of length 47mm along the x axis.
-* now draw a line for 6 mm parellel to y axis and return to y axis.it'll give a closed structure.
-<img width="628" height="470" alt="876be0d1-5118-4946-af28-dc1408704f1e" src="https://github.com/user-attachments/assets/3639b09a-4770-4ea0-ab44-a040500021c5" />
+* Select the top plane.
+* Draw a square of size 30 mm
+* click on finish sketch and extrude the square for 4 mm
+
+<img width="812" height="641" alt="Screenshot 2026-12-01 222525" src="https://github.com/user-attachments/assets/019c6fe1-2eec-4927-b782-f8c50d649f57" />
 
 Step 2:
 
-*   Now draw another along the x axis postive side .
-*   Then draw the portion downwards and follow the similar steps.
-*   Now draw another line above the portion at a certain angle for 56 mm and the closed structure will be formed.
-<img width="963" height="738" alt="9de16f6b-9198-48a2-a380-55a64f39f09d" src="https://github.com/user-attachments/assets/73c2ec96-ee0b-46d7-96c2-286c30e9bfce" />
-
-Step 3:
-
-* On the top part draw four rectangles of length 16 mm and 4 mm
-* Using the extrude option extrude it.
-* And thus the rest stand od the chair is created
-<img width="737" height="768" alt="24fba8b0-4265-402b-a327-20cdcbac8855" src="https://github.com/user-attachments/assets/7ebc9824-ba5c-4ed7-b0c0-b958b050a15b" />
+* Now select the bottom side of the square.
+* On the every four corners of the square draw a small square of size 2mm
+* Extrude the four small squares for 30 mm
+* And thus the given experiment is constructed.
+<img width="537" height="531" alt="Screenshot 2026-12-01 222546" src="https://github.com/user-attachments/assets/b0c8631f-14ff-4e51-8497-402fad28e295" />
 
 ## OUTPUT
-<img width="1600" height="900" alt="63906765-88ec-48a6-9b27-e0c8e5934de0" src="https://github.com/user-attachments/assets/7dc948ef-3366-4d8e-b29d-4c48457348d3" />
-<img width="1130" height="797" alt="0c0af516-cfad-4e02-9169-b7dbbbd1cbd9" src="https://github.com/user-attachments/assets/6ac0f12b-7c38-447a-b0b8-253406fc5a2e" />
+<img width="687" height="727" alt="Screenshot 2026-12-04 124221" src="https://github.com/user-attachments/assets/6f02042c-57a2-4759-9d92-b2acd423d0cd" />
+<img width="948" height="671" alt="Screenshot 2026-12-04 124609" src="https://github.com/user-attachments/assets/9b305e1c-e2c3-454d-b400-9b07e649f78e" />
 
 
 ## RESULT:
